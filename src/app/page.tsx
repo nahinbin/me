@@ -1,11 +1,5 @@
-import { NeuralNoise } from "@/components/ui/neural-noise";
-import { PillNavbar } from "@/components/ui/pill-navbar";
+import { HomeView } from "./home-view";
 
 export default function Home() {
-  return (
-    <div className="relative min-h-dvh w-full overflow-hidden">
-      <NeuralNoise />
-      <PillNavbar />
-    </div>
-  );
+  return <HomeView />;
 }

@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "welcome-to-my-blog",
+    "title": "Welcome to my blog",
+    "excerpt": "This is the first post. Use admin.nahin.space to add more.",
+    "content": "You now have a blog subdomain and an admin panel. Create new posts from the admin page, and they will automatically appear here.",
+    "createdAt": "2026-05-04T00:00:00.000Z"
+  }
+]
